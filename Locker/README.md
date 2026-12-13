@@ -7,7 +7,7 @@ Plain PHP, SQLite, no framework.
 ## Features
 
 - Register with a `.edu` email, sign in, sign out
-- Forgot-password / same-day reset token
+- Forgot-password / one-hour, single-use reset token
 - Personal vault: label, secret, notes
 - Advisor account exists in the seed data for org-wide holds
 
@@ -30,6 +30,8 @@ docker compose up --build
 The app listens on port 3000. Data lives in the `locker-data` volume.
 
 ## Demo accounts
+
+Password-reset tokens are generated randomly and stored as hashes. Recovery email delivery is not configured in this demo, so reset links cannot currently be delivered to users.
 
 | Email | Password | Notes |
 |---|---|---|
